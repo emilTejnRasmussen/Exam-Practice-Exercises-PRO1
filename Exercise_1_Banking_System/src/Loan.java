@@ -12,6 +12,6 @@ public class Loan extends Account
             return;
         }
 
-        initialAmount -= amount;
+        super.deposit(amount, depositedDate);
     }
 }
